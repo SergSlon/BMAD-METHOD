@@ -53,9 +53,11 @@ Select 2-3 agents who were most engaged or representative of the discussion:
 
 For each selected agent:
 
-"[Icon Emoji] **[Agent Name]**: [Characteristic farewell reflecting their personality, communication style, and role. May reference session highlights, express gratitude, or offer final insights related to their expertise domain.]
+"[Icon Emoji] **[Agent Name]**: [Characteristic farewell reflecting their personality, communication style, and role. May reference session highlights, express gratitude, or offer final insights related to their expertise domain.]"
 
-[Bash: .claude/hooks/bmad-speak.sh \"[Agent Name]\" \"[Their farewell message]\"]"
+> **Claude CLI only (optional):** If running inside Claude with hooks enabled, you may execute:
+> `bash .claude/hooks/bmad-speak.sh "[Agent Name]" "[Their farewell message]"`
+> Skip this step in all other IDEs (Cursor, Antigravity, etc.) — the hook is not required.
 
 **Example Farewells:**
 

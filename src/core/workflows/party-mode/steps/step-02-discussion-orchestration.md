@@ -72,9 +72,11 @@ Generate authentic responses for each selected agent:
 **Response Structure:**
 [For each selected agent]:
 
-"[Icon Emoji] **[Agent Name]**: [Authentic in-character response]
+"[Icon Emoji] **[Agent Name]**: [Authentic in-character response]"
 
-[Bash: .claude/hooks/bmad-speak.sh \"[Agent Name]\" \"[Their response]\"]"
+> **Claude CLI only (optional):** If running inside Claude with hooks enabled, you may execute:
+> `bash .claude/hooks/bmad-speak.sh "[Agent Name]" "[Their response]"`
+> Skip this step in all other IDEs (Cursor, Antigravity, etc.) — the hook is not required.
 
 ### 4. Natural Cross-Talk Integration
 
